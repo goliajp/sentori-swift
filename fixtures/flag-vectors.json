@@ -1,0 +1,2316 @@
+{
+  "groups": [
+    {
+      "cases": [
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":"pro"}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "is.string",
+          "name": "is.string: \"pro\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":"Pro"}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "is.string",
+          "name": "is.string: \"Pro\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":"pro "}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "is.string",
+          "name": "is.string: \"pro \"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":true}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "is.string",
+          "name": "is.string: true",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":null}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "is.string",
+          "name": "is.string: null",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "is.string",
+          "name": "is.string: unset",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":"café"}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "is.unicode",
+          "name": "is.unicode: \"café\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":"café"}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "is.unicode",
+          "name": "is.unicode: \"café\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":""}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "is.empty",
+          "name": "is.empty: \"\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":null}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "is.empty",
+          "name": "is.empty: null",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "is.empty",
+          "name": "is.empty: unset",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":1}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "is.int",
+          "name": "is.int: 1",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":2}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "is.int",
+          "name": "is.int: 2",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":1.5}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "is.int",
+          "name": "is.int: 1.5",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":true}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "is.int",
+          "name": "is.int: true",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":"1"}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "is.int",
+          "name": "is.int: \"1\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":9007199254740991}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "is.largest-int",
+          "name": "is.largest-int: 9007199254740991",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":9007199254740990}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "is.largest-int",
+          "name": "is.largest-int: 9007199254740990",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":true}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "is.bool",
+          "name": "is.bool: true",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":false}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "is.bool",
+          "name": "is.bool: false",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":1}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "is.bool",
+          "name": "is.bool: 1",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":"true"}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "is.bool",
+          "name": "is.bool: \"true\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":"free"}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "isNot.string",
+          "name": "isNot.string: \"free\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":"pro"}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "isNot.string",
+          "name": "isNot.string: \"pro\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":1}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "isNot.string",
+          "name": "isNot.string: 1",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":null}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "isNot.string",
+          "name": "isNot.string: null",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "isNot.string",
+          "name": "isNot.string: unset",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":"pro"}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "in.mixed",
+          "name": "in.mixed: \"pro\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":2}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "in.mixed",
+          "name": "in.mixed: 2",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":true}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "in.mixed",
+          "name": "in.mixed: true",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":1}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "in.mixed",
+          "name": "in.mixed: 1",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":"2"}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "in.mixed",
+          "name": "in.mixed: \"2\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":["pro"]}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "in.mixed",
+          "name": "in.mixed: [\"pro\"]",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":{"pro":true}}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "in.mixed",
+          "name": "in.mixed: {\"pro\":true}",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "in.mixed",
+          "name": "in.mixed: unset",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":"x"}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "exists.true",
+          "name": "exists.true: \"x\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":""}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "exists.true",
+          "name": "exists.true: \"\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":false}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "exists.true",
+          "name": "exists.true: false",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":0}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "exists.true",
+          "name": "exists.true: 0",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":null}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "exists.true",
+          "name": "exists.true: null",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "exists.true",
+          "name": "exists.true: unset",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":""}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "exists.false",
+          "name": "exists.false: \"\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":false}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "exists.false",
+          "name": "exists.false: false",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":null}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "exists.false",
+          "name": "exists.false: null",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "exists.false",
+          "name": "exists.false: unset",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":"ja-JP"}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "prefix.text",
+          "name": "prefix.text: \"ja-JP\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":"ja-"}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "prefix.text",
+          "name": "prefix.text: \"ja-\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":"ja"}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "prefix.text",
+          "name": "prefix.text: \"ja\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":"JA-JP"}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "prefix.text",
+          "name": "prefix.text: \"JA-JP\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":1}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "prefix.text",
+          "name": "prefix.text: 1",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "prefix.text",
+          "name": "prefix.text: unset",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":"x"}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "prefix.empty",
+          "name": "prefix.empty: \"x\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":""}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "prefix.empty",
+          "name": "prefix.empty: \"\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":1}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "prefix.empty",
+          "name": "prefix.empty: 1",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "prefix.empty",
+          "name": "prefix.empty: unset",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":"é"}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "prefix.unicode",
+          "name": "prefix.unicode: \"é\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":"é"}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "prefix.unicode",
+          "name": "prefix.unicode: \"é\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":"6.0.9"}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "versionGte",
+          "name": "versionGte: \"6.0.9\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":"v6.1.0-beta"}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "versionGte",
+          "name": "versionGte: \"v6.1.0-beta\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":"6.10"}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "versionGte",
+          "name": "versionGte: \"6.10\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":"latest"}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "versionGte",
+          "name": "versionGte: \"latest\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":""}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "versionGte",
+          "name": "versionGte: \"\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":6}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "versionGte",
+          "name": "versionGte: 6",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "versionGte",
+          "name": "versionGte: unset",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":"6.0.9"}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "versionGt",
+          "name": "versionGt: \"6.0.9\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":"v6.1.0-beta"}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "versionGt",
+          "name": "versionGt: \"v6.1.0-beta\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":"6.10"}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "versionGt",
+          "name": "versionGt: \"6.10\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":"latest"}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "versionGt",
+          "name": "versionGt: \"latest\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":""}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "versionGt",
+          "name": "versionGt: \"\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":6}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "versionGt",
+          "name": "versionGt: 6",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "versionGt",
+          "name": "versionGt: unset",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":"6.0.9"}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "versionLte",
+          "name": "versionLte: \"6.0.9\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":"v6.1.0-beta"}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "versionLte",
+          "name": "versionLte: \"v6.1.0-beta\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":"6.10"}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "versionLte",
+          "name": "versionLte: \"6.10\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":"latest"}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "versionLte",
+          "name": "versionLte: \"latest\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":""}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "versionLte",
+          "name": "versionLte: \"\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":6}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "versionLte",
+          "name": "versionLte: 6",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "versionLte",
+          "name": "versionLte: unset",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":"6.0.9"}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "versionLt",
+          "name": "versionLt: \"6.0.9\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":"v6.1.0-beta"}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "versionLt",
+          "name": "versionLt: \"v6.1.0-beta\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":"6.10"}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "versionLt",
+          "name": "versionLt: \"6.10\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":"latest"}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "versionLt",
+          "name": "versionLt: \"latest\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":""}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "versionLt",
+          "name": "versionLt: \"\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"v":6}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "versionLt",
+          "name": "versionLt: 6",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "versionLt",
+          "name": "versionLt: unset",
+          "safe": false
+        }
+      ],
+      "name": "operators",
+      "response": {
+        "authorizedUntil": null,
+        "capabilities": {"exposures":false,"usage":false},
+        "expiresAt": "2026-12-25T03:00:00Z",
+        "flags": [
+          {
+            "key": "exists.false",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"},"when":{"context":"v","exists":false}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "exists.true",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"},"when":{"context":"v","exists":true}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "in.mixed",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"},"when":{"context":"v","in":["pro",2,true]}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "is.bool",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"},"when":{"context":"v","is":true}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "is.empty",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"},"when":{"context":"v","is":""}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "is.int",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"},"when":{"context":"v","is":1}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "is.largest-int",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"},"when":{"context":"v","is":9007199254740991}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "is.string",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"},"when":{"context":"v","is":"pro"}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "is.unicode",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"},"when":{"context":"v","is":"café"}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "isNot.string",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"},"when":{"context":"v","isNot":"pro"}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "prefix.empty",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"},"when":{"context":"v","prefix":""}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "prefix.text",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"},"when":{"context":"v","prefix":"ja-"}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "prefix.unicode",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"},"when":{"context":"v","prefix":"e"}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "versionGt",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"},"when":{"context":"v","versionGt":"6.1"}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "versionGte",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"},"when":{"context":"v","versionGte":"6.1"}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "versionLt",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"},"when":{"context":"v","versionLt":"6.1"}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "versionLte",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"},"when":{"context":"v","versionLte":"6.1"}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          }
+        ],
+        "instance": {"generation":7,"id":"019e2b7c-0000-7000-8000-000000000001"},
+        "issuedAt": "2026-12-24T03:00:00Z",
+        "killEpoch": 38,
+        "rulesetVersion": 41,
+        "schemaVersion": 1,
+        "scope": {"context":{},"environment":"production","platform":"ios","project":"019f0000-0000-7000-8000-000000000002","subject":{"status":"anonymous"}}
+      }
+    },
+    {
+      "cases": [
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"city":"tokyo","plan":"pro"}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "all",
+          "name": "all: both",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"plan":"pro"}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "all",
+          "name": "all: one",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "all",
+          "name": "all: neither",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"city":"tokyo","plan":"pro"}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "any",
+          "name": "any: both",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"plan":"pro"}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "any",
+          "name": "any: one",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "any",
+          "name": "any: neither",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"city":"tokyo","plan":"pro"}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "not",
+          "name": "not: both",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"plan":"pro"}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "not",
+          "name": "not: one",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "not",
+          "name": "not: neither",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"city":"tokyo","plan":"pro"}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "nested",
+          "name": "nested: both",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"plan":"pro"}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "nested",
+          "name": "nested: one",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "nested",
+          "name": "nested: neither",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"city":"tokyo","plan":"pro"}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "not.version",
+          "name": "not.version: both",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"plan":"pro"}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "not.version",
+          "name": "not.version: one",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "not.version",
+          "name": "not.version: neither",
+          "safe": false
+        }
+      ],
+      "name": "trees",
+      "response": {
+        "authorizedUntil": null,
+        "capabilities": {"exposures":false,"usage":false},
+        "expiresAt": "2026-12-25T03:00:00Z",
+        "flags": [
+          {
+            "key": "all",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"},"when":{"all":[{"context":"plan","is":"pro"},{"context":"city","is":"tokyo"}]}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "any",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"},"when":{"any":[{"context":"plan","is":"pro"},{"context":"city","is":"tokyo"}]}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "nested",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [
+              {
+                "id": "r1",
+                "serve": {"variant":"on"},
+                "when": {"any":[{"all":[{"context":"plan","is":"pro"},{"not":{"context":"city","is":"tokyo"}}]},{"context":"plan","exists":false}]}
+              }
+            ],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "not",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"},"when":{"not":{"context":"plan","is":"pro"}}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "not.version",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"},"when":{"not":{"context":"plan","versionGte":"1"}}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          }
+        ],
+        "instance": {"generation":7,"id":"019e2b7c-0000-7000-8000-000000000001"},
+        "issuedAt": "2026-12-24T03:00:00Z",
+        "killEpoch": 38,
+        "rulesetVersion": 41,
+        "schemaVersion": 1,
+        "scope": {"context":{},"environment":"production","platform":"ios","project":"019f0000-0000-7000-8000-000000000002","subject":{"status":"anonymous"}}
+      }
+    },
+    {
+      "cases": [
+        {
+          "cache": "ready",
+          "device": {"appVersion":"6.0.26120101","context":{}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "app.gte",
+          "name": "app.gte: \"6.0.26120101\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"6.0.26120101","context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "app.lt",
+          "name": "app.lt: \"6.0.26120101\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"6.0.26120101","context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "app.is",
+          "name": "app.is: \"6.0.26120101\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"6.0.26120101","context":{}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "app.exists",
+          "name": "app.exists: \"6.0.26120101\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"6.0.26120100","context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "app.gte",
+          "name": "app.gte: \"6.0.26120100\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"6.0.26120100","context":{}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "app.lt",
+          "name": "app.lt: \"6.0.26120100\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"6.0.26120100","context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "app.is",
+          "name": "app.is: \"6.0.26120100\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"6.0.26120100","context":{}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "app.exists",
+          "name": "app.exists: \"6.0.26120100\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"v6.0.26120102-rc.1","context":{}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "app.gte",
+          "name": "app.gte: \"v6.0.26120102-rc.1\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"v6.0.26120102-rc.1","context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "app.lt",
+          "name": "app.lt: \"v6.0.26120102-rc.1\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"v6.0.26120102-rc.1","context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "app.is",
+          "name": "app.is: \"v6.0.26120102-rc.1\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"v6.0.26120102-rc.1","context":{}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "app.exists",
+          "name": "app.exists: \"v6.0.26120102-rc.1\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"6.1","context":{}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "app.gte",
+          "name": "app.gte: \"6.1\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"6.1","context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "app.lt",
+          "name": "app.lt: \"6.1\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"6.1","context":{}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "app.is",
+          "name": "app.is: \"6.1\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"6.1","context":{}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "app.exists",
+          "name": "app.exists: \"6.1\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"6.1.0","context":{}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "app.gte",
+          "name": "app.gte: \"6.1.0\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"6.1.0","context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "app.lt",
+          "name": "app.lt: \"6.1.0\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"6.1.0","context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "app.is",
+          "name": "app.is: \"6.1.0\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"6.1.0","context":{}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "app.exists",
+          "name": "app.exists: \"6.1.0\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"5","context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "app.gte",
+          "name": "app.gte: \"5\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"5","context":{}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "app.lt",
+          "name": "app.lt: \"5\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"5","context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "app.is",
+          "name": "app.is: \"5\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"5","context":{}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "app.exists",
+          "name": "app.exists: \"5\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"nightly","context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "app.gte",
+          "name": "app.gte: \"nightly\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"nightly","context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "app.lt",
+          "name": "app.lt: \"nightly\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"nightly","context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "app.is",
+          "name": "app.is: \"nightly\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"nightly","context":{}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "app.exists",
+          "name": "app.exists: \"nightly\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"6.0.1000000000000000000","context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "app.gte",
+          "name": "app.gte: \"6.0.1000000000000000000\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"6.0.1000000000000000000","context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "app.lt",
+          "name": "app.lt: \"6.0.1000000000000000000\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"6.0.1000000000000000000","context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "app.is",
+          "name": "app.is: \"6.0.1000000000000000000\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"6.0.1000000000000000000","context":{}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "app.exists",
+          "name": "app.exists: \"6.0.1000000000000000000\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"","context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "app.gte",
+          "name": "app.gte: \"\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"","context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "app.lt",
+          "name": "app.lt: \"\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"","context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "app.is",
+          "name": "app.is: \"\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"","context":{}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "app.exists",
+          "name": "app.exists: \"\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "app.gte",
+          "name": "app.gte: unset",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "app.lt",
+          "name": "app.lt: unset",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "app.is",
+          "name": "app.is: unset",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "app.exists",
+          "name": "app.exists: unset",
+          "safe": false
+        }
+      ],
+      "name": "app version",
+      "response": {
+        "authorizedUntil": null,
+        "capabilities": {"exposures":false,"usage":false},
+        "expiresAt": "2026-12-25T03:00:00Z",
+        "flags": [
+          {
+            "key": "app.exists",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"},"when":{"device":"appVersion","exists":true}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "app.gte",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"},"when":{"device":"appVersion","versionGte":"6.0.26120101"}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "app.is",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"},"when":{"device":"appVersion","is":"6.1"}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "app.lt",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"},"when":{"device":"appVersion","versionLt":"6.0.26120101"}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          }
+        ],
+        "instance": {"generation":7,"id":"019e2b7c-0000-7000-8000-000000000001"},
+        "issuedAt": "2026-12-24T03:00:00Z",
+        "killEpoch": 38,
+        "rulesetVersion": 41,
+        "schemaVersion": 1,
+        "scope": {"context":{},"environment":"production","platform":"ios","project":"019f0000-0000-7000-8000-000000000002","subject":{"status":"anonymous"}}
+      }
+    },
+    {
+      "cases": [
+        {
+          "cache": "ready",
+          "device": {"appVersion":"6.1","context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "versionGte",
+          "name": "versionGte \"latest\": \"6.1\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"latest","context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "versionGte",
+          "name": "versionGte \"latest\": \"latest\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"6.1","context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "versionGt",
+          "name": "versionGt \"latest\": \"6.1\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"latest","context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "versionGt",
+          "name": "versionGt \"latest\": \"latest\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"6.1","context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "versionLte",
+          "name": "versionLte \"latest\": \"6.1\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"latest","context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "versionLte",
+          "name": "versionLte \"latest\": \"latest\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"6.1","context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "versionLt",
+          "name": "versionLt \"latest\": \"6.1\"",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":"latest","context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "versionLt",
+          "name": "versionLt \"latest\": \"latest\"",
+          "safe": false
+        }
+      ],
+      "name": "unreadable version literals",
+      "response": {
+        "authorizedUntil": null,
+        "capabilities": {"exposures":false,"usage":false},
+        "expiresAt": "2026-12-25T03:00:00Z",
+        "flags": [
+          {
+            "key": "versionGte",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"},"when":{"device":"appVersion","versionGte":"latest"}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "versionGt",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"},"when":{"device":"appVersion","versionGt":"latest"}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "versionLte",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"},"when":{"device":"appVersion","versionLte":"latest"}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "versionLt",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"},"when":{"device":"appVersion","versionLt":"latest"}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          }
+        ],
+        "instance": {"generation":7,"id":"019e2b7c-0000-7000-8000-000000000001"},
+        "issuedAt": "2026-12-24T03:00:00Z",
+        "killEpoch": 38,
+        "rulesetVersion": 41,
+        "schemaVersion": 1,
+        "scope": {"context":{},"environment":"production","platform":"ios","project":"019f0000-0000-7000-8000-000000000002","subject":{"status":"anonymous"}}
+      }
+    },
+    {
+      "cases": [
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"STATIC","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "always",
+          "name": "a rule without a condition",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "never",
+          "name": "no rules",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":true,"variant":null},
+          "key": "never",
+          "name": "no rules, compiled value true",
+          "safe": true
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"plan":"pro"}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"block","rulesetVersion":41,"value":false,"variant":"off"},
+          "key": "off.first",
+          "name": "the first match wins",
+          "safe": true
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"plan":"free"}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"STATIC","ruleId":"rest","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "off.first",
+          "name": "a later rule matches",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"plan":"pro"}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"pro","rulesetVersion":41,"value":"","variant":"none"},
+          "key": "layout",
+          "name": "a string value",
+          "safe": "list"
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"plan":"free"}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"paid","rulesetVersion":41,"value":"","variant":"none"},
+          "key": "layout",
+          "name": "the second rule",
+          "safe": "list"
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"no_rule","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":"list","variant":null},
+          "key": "layout",
+          "name": "a string flag, no match",
+          "safe": "list"
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"plan":"pro"}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"TARGETING_MATCH","ruleId":"pro","rulesetVersion":41,"value":9007199254740991,"variant":"high"},
+          "key": "limit",
+          "name": "an integer value",
+          "safe": 7
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{"plan":"pro"}},
+          "expect": {"cause":"type_mismatch","errorCode":"TYPE_MISMATCH","reason":"ERROR","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "layout",
+          "name": "a string flag read as a boolean",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"type_mismatch","errorCode":"TYPE_MISMATCH","reason":"ERROR","ruleId":null,"rulesetVersion":41,"value":1,"variant":null},
+          "key": "always",
+          "name": "a boolean flag read as an integer",
+          "safe": 1
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"type_mismatch","errorCode":"TYPE_MISMATCH","reason":"ERROR","ruleId":null,"rulesetVersion":41,"value":"on","variant":null},
+          "key": "always",
+          "name": "a boolean flag read as a string",
+          "safe": "on"
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"type_mismatch","errorCode":"TYPE_MISMATCH","reason":"ERROR","ruleId":null,"rulesetVersion":41,"value":"x","variant":null},
+          "key": "never",
+          "name": "another type, and no match",
+          "safe": "x"
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"killed","errorCode":null,"reason":"DISABLED","ruleId":null,"rulesetVersion":41,"value":true,"variant":null},
+          "key": "killed",
+          "name": "killed keeps the compiled value",
+          "safe": true
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"killed","errorCode":null,"reason":"DISABLED","ruleId":null,"rulesetVersion":41,"value":1,"variant":null},
+          "key": "killed",
+          "name": "killed comes before the type",
+          "safe": 1
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"needs_subject","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "for.org",
+          "name": "needs a subject",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"unknown_flag","errorCode":"FLAG_NOT_FOUND","reason":"ERROR","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "missing",
+          "name": "not in the response",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"unknown_flag","errorCode":"FLAG_NOT_FOUND","reason":"ERROR","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "Always",
+          "name": "keys are case-sensitive",
+          "safe": false
+        },
+        {
+          "cache": "lease_ended",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"expired","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "always",
+          "name": "the lease is over",
+          "safe": false
+        },
+        {
+          "cache": "lease_ended",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"expired","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "killed",
+          "name": "killed, the lease is over",
+          "safe": false
+        },
+        {
+          "cache": "lease_ended",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"unknown_flag","errorCode":"FLAG_NOT_FOUND","reason":"ERROR","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "missing",
+          "name": "not in the response, the lease is over",
+          "safe": false
+        },
+        {
+          "cache": "not_ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"not_ready","errorCode":"PROVIDER_NOT_READY","reason":"ERROR","ruleId":null,"rulesetVersion":null,"value":false,"variant":null},
+          "key": "always",
+          "name": "the cache is not loaded",
+          "safe": false
+        },
+        {
+          "cache": "no_cache",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"no_cache","errorCode":"PROVIDER_NOT_READY","reason":"ERROR","ruleId":null,"rulesetVersion":null,"value":false,"variant":null},
+          "key": "always",
+          "name": "there is no cache",
+          "safe": false
+        }
+      ],
+      "name": "states",
+      "response": {
+        "authorizedUntil": null,
+        "capabilities": {"exposures":false,"usage":false},
+        "expiresAt": "2026-12-25T03:00:00Z",
+        "flags": [
+          {
+            "key": "always",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {"key":"killed","kind":"kill","part":"public","state":"killed","type":"bool"},
+          {
+            "key": "layout",
+            "kind": "release",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"pro","serve":{"variant":"none"},"when":{"context":"plan","is":"pro"}},{"id":"paid","serve":{"variant":"none"},"when":{"context":"plan","exists":true}}],
+            "state": "active",
+            "type": "string",
+            "variants": {"grid":"grid","list":"list","none":""}
+          },
+          {
+            "key": "limit",
+            "kind": "release",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"pro","serve":{"variant":"high"},"when":{"context":"plan","is":"pro"}},{"id":"paid","serve":{"variant":"high"},"when":{"context":"plan","exists":true}}],
+            "state": "active",
+            "type": "int",
+            "variants": {"high":9007199254740991,"low":-1}
+          },
+          {"key":"never","kind":"kill","onExpiry":"safe","part":"public","rules":[],"state":"active","type":"bool","variants":{"off":false,"on":true}},
+          {
+            "key": "off.first",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"block","serve":{"variant":"off"},"when":{"context":"plan","is":"pro"}},{"id":"rest","serve":{"variant":"on"}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {"key":"for.org","needs":"subject"}
+        ],
+        "instance": {"generation":7,"id":"019e2b7c-0000-7000-8000-000000000001"},
+        "issuedAt": "2026-12-24T03:00:00Z",
+        "killEpoch": 38,
+        "rulesetVersion": 41,
+        "schemaVersion": 1,
+        "scope": {"context":{},"environment":"production","platform":"ios","project":"019f0000-0000-7000-8000-000000000002","subject":{"status":"anonymous"}}
+      }
+    },
+    {
+      "cases": [
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"held","errorCode":null,"reason":"DISABLED","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "always",
+          "name": "always",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"held","errorCode":null,"reason":"DISABLED","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "killed",
+          "name": "killed",
+          "safe": false
+        }
+      ],
+      "name": "held",
+      "response": {
+        "authorizedUntil": null,
+        "capabilities": {"exposures":false,"usage":false},
+        "expiresAt": "2026-12-25T03:00:00Z",
+        "flags": [
+          {"key":"always","kind":"kill","part":"public","state":"held","type":"bool"},
+          {"key":"killed","kind":"kill","part":"public","state":"held","type":"bool"},
+          {"key":"layout","kind":"release","part":"public","state":"held","type":"string"},
+          {"key":"limit","kind":"release","part":"public","state":"held","type":"int"},
+          {"key":"never","kind":"kill","part":"public","state":"held","type":"bool"},
+          {"key":"off.first","kind":"kill","part":"public","state":"held","type":"bool"}
+        ],
+        "instance": {"generation":7,"id":"019e2b7c-0000-7000-8000-000000000001"},
+        "issuedAt": "2026-12-24T03:00:00Z",
+        "killEpoch": 38,
+        "rulesetVersion": 41,
+        "schemaVersion": 1,
+        "scope": {"context":{},"environment":"production","platform":"ios","project":"019f0000-0000-7000-8000-000000000002","subject":{"status":"anonymous"}}
+      }
+    },
+    {
+      "cases": [
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"STATIC","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "plain",
+          "name": "a known flag among unknown ones",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"needs_schema","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "kind",
+          "name": "kind",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"needs_schema","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "state",
+          "name": "state",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"needs_schema","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "onExpiry",
+          "name": "onExpiry",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"needs_schema","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "type",
+          "name": "type",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"needs_schema","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "needs.schema",
+          "name": "needs.schema",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"needs_schema","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "needs.other",
+          "name": "needs.other",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"needs_schema","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "killed.kind",
+          "name": "killed.kind",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"needs_schema","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "serve.tag",
+          "name": "serve.tag",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"needs_schema","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "serve.second-tag",
+          "name": "serve.second-tag",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"needs_schema","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "operator",
+          "name": "operator",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"needs_schema","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "operator.second",
+          "name": "operator.second",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"needs_schema","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "operator.nested",
+          "name": "operator.nested",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"needs_schema","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "operand",
+          "name": "operand",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"needs_schema","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "namespace",
+          "name": "namespace",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"needs_schema","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "device.field",
+          "name": "device.field",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"needs_schema","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "combinator",
+          "name": "combinator",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"needs_schema","errorCode":null,"reason":"DEFAULT","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "variant.undeclared",
+          "name": "variant.undeclared",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"STATIC","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "extra.field",
+          "name": "extra.field",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"STATIC","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "extra.rule-field",
+          "name": "extra.rule-field",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"rule","errorCode":null,"reason":"STATIC","ruleId":"r1","rulesetVersion":41,"value":true,"variant":"on"},
+          "key": "part.other",
+          "name": "part.other",
+          "safe": false
+        },
+        {
+          "cache": "ready",
+          "device": {"appVersion":null,"context":{}},
+          "expect": {"cause":"killed","errorCode":null,"reason":"DISABLED","ruleId":null,"rulesetVersion":41,"value":false,"variant":null},
+          "key": "killed.rules",
+          "name": "killed.rules",
+          "safe": false
+        }
+      ],
+      "name": "newer server",
+      "response": {
+        "authorizedUntil": null,
+        "capabilities": {"exposures":false,"usage":false},
+        "expiresAt": "2026-12-25T03:00:00Z",
+        "flags": [
+          {
+            "key": "plain",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "kind",
+            "kind": "shutoff",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {"key":"state","kind":"kill","onExpiry":"safe","part":"public","rules":[],"state":"off","type":"bool","variants":{"off":false,"on":true}},
+          {
+            "key": "onExpiry",
+            "kind": "kill",
+            "onExpiry": "keep",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "type",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"}}],
+            "state": "active",
+            "type": "json",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "needs.schema",
+            "kind": "kill",
+            "needs": "schema",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "needs.other",
+            "kind": "kill",
+            "needs": "attestation",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "killed.kind",
+            "kind": "shutoff",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"}}],
+            "state": "killed",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "serve.tag",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"split":{"method":"sha256-be32-v1","weights":[["on",10000]]}}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "serve.second-tag",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"split":{},"variant":"on"}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "operator",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"}},{"id":"r2","serve":{"variant":"on"},"when":{"context":"v","matches":"^a"}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "operator.second",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"}},{"id":"r2","serve":{"variant":"on"},"when":{"context":"v","ignoreCase":true,"is":"a"}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "operator.nested",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"}},{"id":"r2","serve":{"variant":"on"},"when":{"not":{"any":[{"context":"v","matches":"^a"}]}}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "operand",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"}},{"id":"r2","serve":{"variant":"on"},"when":{"context":"v","is":["a"]}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "namespace",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"}},{"id":"r2","serve":{"variant":"on"},"when":{"in":["org-42"],"subject":"org"}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "device.field",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"}},{"id":"r2","serve":{"variant":"on"},"when":{"device":"model","is":"a"}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "combinator",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"}},{"id":"r2","serve":{"variant":"on"},"when":{"atLeast":2,"of":[]}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "variant.undeclared",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"blue"}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "enrollment": {"run":"r"},
+            "key": "extra.field",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","serve":{"variant":"on"}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "extra.rule-field",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "public",
+            "rules": [{"id":"r1","note":{"a":[1]},"serve":{"variant":"on"}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {
+            "key": "part.other",
+            "kind": "kill",
+            "onExpiry": "safe",
+            "part": "subject",
+            "rules": [{"id":"r1","serve":{"variant":"on"}}],
+            "state": "active",
+            "type": "bool",
+            "variants": {"off":false,"on":true}
+          },
+          {"key":"killed.rules","kind":"kill","onExpiry":"safe","part":"public","rules":[{"serve":{}}],"state":"killed","type":"json","variants":{"off":false,"on":true}}
+        ],
+        "instance": {"generation":7,"id":"019e2b7c-0000-7000-8000-000000000001"},
+        "issuedAt": "2026-12-24T03:00:00Z",
+        "killEpoch": 38,
+        "layers": [{"id":"checkout","salt":"s"}],
+        "rulesetVersion": 41,
+        "schemaVersion": 1,
+        "scope": {"context":{},"environment":"production","platform":"ios","project":"019f0000-0000-7000-8000-000000000002","subject":{"status":"anonymous"}}
+      }
+    }
+  ],
+  "note": "Generated from core/crates/flag-rules, the reference for how a device reads and evaluates feature flags. Regenerate with scripts/gen-flag-vectors.mjs; never hand-edit.",
+  "requestedSchema": 1,
+  "responses": [
+    {
+      "accepted": true,
+      "body": "{\"authorizedUntil\":null,\"capabilities\":{\"exposures\":false,\"usage\":false},\"expiresAt\":\"2026-12-25T03:00:00Z\",\"flags\":[],\"instance\":{\"generation\":7,\"id\":\"019e2b7c-0000-7000-8000-000000000001\"},\"issuedAt\":\"2026-12-24T03:00:00Z\",\"killEpoch\":38,\"rulesetVersion\":41,\"schemaVersion\":1,\"scope\":{\"context\":{},\"environment\":\"production\",\"platform\":\"ios\",\"project\":\"019f0000-0000-7000-8000-000000000002\",\"subject\":{\"status\":\"anonymous\"}}}",
+      "name": "no flags"
+    },
+    {
+      "accepted": true,
+      "body": "{\"authorizedUntil\":null,\"capabilities\":{\"exposures\":false,\"usage\":false},\"expiresAt\":\"2026-12-25T03:00:00Z\",\"flags\":[],\"instance\":{\"generation\":7,\"id\":\"019e2b7c-0000-7000-8000-000000000001\"},\"issuedAt\":\"2026-12-24T03:00:00Z\",\"killEpoch\":38,\"layers\":[],\"rulesetVersion\":41,\"schemaVersion\":1,\"scope\":{\"context\":{},\"environment\":\"production\",\"platform\":\"ios\",\"project\":\"019f0000-0000-7000-8000-000000000002\",\"subject\":{\"status\":\"anonymous\"}}}",
+      "name": "an unknown top-level field"
+    },
+    {
+      "accepted": false,
+      "body": "{\"authorizedUntil\":null,\"capabilities\":{\"exposures\":false,\"usage\":false},\"expiresAt\":\"2026-12-25T03:00:00Z\",\"flags\":[],\"instance\":{\"generation\":7,\"id\":\"019e2b7c-0000-7000-8000-000000000001\"},\"issuedAt\":\"2026-12-24T03:00:00Z\",\"killEpoch\":38,\"rulesetVersion\":41,\"schemaVersion\":2,\"scope\":{\"context\":{},\"environment\":\"production\",\"platform\":\"ios\",\"project\":\"019f0000-0000-7000-8000-000000000002\",\"subject\":{\"status\":\"anonymous\"}}}",
+      "name": "a newer schema"
+    },
+    {
+      "accepted": false,
+      "body": "{\"authorizedUntil\":null,\"capabilities\":{\"exposures\":false,\"usage\":false},\"expiresAt\":\"2026-12-25T03:00:00Z\",\"flags\":[],\"instance\":{\"generation\":7,\"id\":\"019e2b7c-0000-7000-8000-000000000001\"},\"issuedAt\":\"2026-12-24T03:00:00Z\",\"killEpoch\":38,\"rulesetVersion\":41,\"schemaVersion\":\"1\",\"scope\":{\"context\":{},\"environment\":\"production\",\"platform\":\"ios\",\"project\":\"019f0000-0000-7000-8000-000000000002\",\"subject\":{\"status\":\"anonymous\"}}}",
+      "name": "a schema version that is text"
+    },
+    {
+      "accepted": false,
+      "body": "{\"authorizedUntil\":null,\"capabilities\":{\"exposures\":false,\"usage\":false},\"expiresAt\":\"2026-12-25T03:00:00Z\",\"flags\":{},\"instance\":{\"generation\":7,\"id\":\"019e2b7c-0000-7000-8000-000000000001\"},\"issuedAt\":\"2026-12-24T03:00:00Z\",\"killEpoch\":38,\"rulesetVersion\":41,\"schemaVersion\":1,\"scope\":{\"context\":{},\"environment\":\"production\",\"platform\":\"ios\",\"project\":\"019f0000-0000-7000-8000-000000000002\",\"subject\":{\"status\":\"anonymous\"}}}",
+      "name": "flags that are not a list"
+    },
+    {"accepted":false,"body":"[]","name":"a list instead of a response"},
+    {"accepted":false,"body":"<html></html>","name":"a page instead of a response"},
+    {"accepted":false,"body":"{\"schemaVersion\":1,\"flags\":[","name":"a truncated response"},
+    {"accepted":false,"body":"","name":"nothing"}
+  ],
+  "versions": [
+    {"left":"4.2.0","order":"less","right":"4.10.0"},
+    {"left":"6.0.26120101","order":"greater","right":"6.0.26113099"},
+    {"left":"4.2","order":"equal","right":"4.2.0"},
+    {"left":"7","order":"equal","right":"7.0.0.0"},
+    {"left":"7","order":"greater","right":"6.99.99.99"},
+    {"left":"v6.1","order":"equal","right":"6.1"},
+    {"left":"6.1-beta","order":"equal","right":"6.1"},
+    {"left":"6.1.2+2261","order":"equal","right":"6.1.2"},
+    {"left":"6.1-9","order":"less","right":"6.1.1"},
+    {"left":"6.1.","order":"equal","right":"6.1"},
+    {"left":"6..1","order":"equal","right":"6"},
+    {"left":"6.1 (42)","order":"equal","right":"6.1"},
+    {"left":"1.2.3.4.5","order":"equal","right":"1.2.3.4.6"},
+    {"left":"1.2.3.4.9999999999999999999","order":"equal","right":"1.2.3.4"},
+    {"left":"1.2.3.5","order":"greater","right":"1.2.3.4.9"},
+    {"left":"01.002","order":"equal","right":"1.2"},
+    {"left":"999999999999999999","order":"greater","right":"999999999999999998"},
+    {"left":"1000000000000000000","order":null,"right":"1"},
+    {"left":"1.0000000000000000001","order":null,"right":"1.1"},
+    {"left":"","order":null,"right":"1"},
+    {"left":"1","order":null,"right":""},
+    {"left":"","order":null,"right":""},
+    {"left":"v","order":null,"right":"1"},
+    {"left":"V1","order":null,"right":"1"},
+    {"left":"vv1","order":null,"right":"1"},
+    {"left":" 1","order":null,"right":"1"},
+    {"left":".1","order":null,"right":"0.1"},
+    {"left":"-1","order":null,"right":"1"},
+    {"left":"latest","order":null,"right":"1"},
+    {"left":"١.٢","order":null,"right":"1.2"}
+  ]
+}
